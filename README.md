@@ -1,7 +1,8 @@
 ## Hi there 👋
 I am Pranjal Wade
 # 💫 About Me:
-I am Pranjal Wade Ai Engineer having strong intersects in Data Science ,Python Language<br>i had done intership in Data Science .<br>Cloud & DevOps: AWS, Git/Github<br>
+I am Pranjal Wade
+Ai Engineer having strong intersects in Data Science ,Python Language<br>i had done intership in Data Science .<br>Cloud & DevOps: AWS, Git/Github<br>
 
 
 ## 🌐 Socials:
